@@ -1,5 +1,13 @@
 name: chromatic
-on: workflow_dispatch
+on:
+  workflow_dispatch:
+    inputs:
+      sha:
+        description: The SHA-1 hash referring to the commit to check.
+        required: true
+      ref:
+        description: The head branch associated with the pull request.
+        required: true
 
 jobs:
   chromatic-deployment:
