@@ -8,32 +8,40 @@
     "@emotion/core": "10.0.22",
     "@emotion/styled": "10.0.23",
     "polished": "3.4.2",
-    "react": "16.12.0",
-    "react-dom": "16.12.0",
-    "relative-deps": "1.0.1"
+    "react": "18.2.0",
+    "react-dom": "18.2.0",
+    "relative-deps": "1.0.1",
+    "@storybook/design-system": "^7.15.11",
+    "chromatic": "^6.19.8",
+    "date-fns": "^2.30.0",
+    "pluralize": "^8.0.0",
+    "urql": "^4.0.3"
   },
   "devDependencies": {
-    "@babel/core": "7.7.5",
-    "@storybook/addon-actions": "^6.4.22",
-    "@storybook/addon-essentials": "^6.4.22",
-    "@storybook/addon-links": "^6.4.22",
-    "@storybook/react": "^6.4.22",
-    "babel-loader": "8.0.6",
+    "@chromaui/addon-visual-tests": "0.0.0",
+    "@storybook/addon-essentials": "^7.1.0-beta.2",
+    "@storybook/addon-interactions": "^7.1.0-beta.2",
+    "@storybook/addon-links": "^7.1.0-beta.2",
+    "@storybook/blocks": "^7.1.0-beta.2",
+    "@storybook/react": "^7.1.0-beta.2",
+    "@storybook/react-vite": "^7.1.0-beta.2",
+    "@storybook/testing-library": "^0.2.0",
+    "@vitejs/plugin-react": "^4.0.3",
     "chromatic": "5.6.1",
-    "react-docgen-typescript-loader": "3.6.0",
-    "react-is": "^17.0.1",
-    "ts-loader": "6.2.1",
-    "typescript": "3.7.3"
+    "storybook": "^7.1.0-beta.2",
+    "typescript": "5.1.6",
+    "vite": "^4.4.2"
   },
   "relativeDependencies": {
+    "@chromaui/addon-visual-tests": "../addon-visual-tests",
     "chromatic": "../chromatic-cli"
   },
   "scripts": {
     "prepare": "relative-deps",
-    "chromatic": "CHROMATIC_INDEX_URL=https://index.chromatic.com chromatic --project-token 2gsw6ht6am",
+    "chromatic": "CHROMATIC_INDEX_URL=https://index.chromatic.com chromatic --project-token gl8xnwffyjk",
     "chromatic-dev": "CHROMATIC_INDEX_URL=https://index.dev-chromatic.com chromatic",
     "chromatic-staging": "CHROMATIC_INDEX_URL=https://index.staging-chromatic.com chromatic --project-token wu94j15cmd7",
-    "storybook": "start-storybook -p 6006 --no-dll",
-    "build-storybook": "build-storybook --no-dll"
+    "storybook": "storybook dev -p 6006",
+    "build-storybook": "storybook build"
   }
 }

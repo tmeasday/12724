@@ -1,13 +1,17 @@
-import React, { ReactNode } from 'react';
-import { DecoratorFunction } from '@storybook/addons';
+import type { Meta, StoryObj } from '@storybook/react';
+import React from 'react';
 
+import * as Shapes from './Shapes';
 import Tile from './Tile';
 
-const withTile: DecoratorFunction<ReactNode> = (storyFn) => <Tile>{storyFn()}</Tile>;
-
 export default {
+  component: Tile,
+  decorators: [(storyFn) => <Tile>{storyFn()}</Tile>],
   title: 'components/Tile',
-  decorators: [withTile],
-};
+} satisfies Meta<typeof Tile>;
 
-export * from './Shapes';
+export const Donut: StoryObj = { render: Shapes.Donut };
+
+export const L: StoryObj = { render: Shapes.L };
+
+export const Dice: StoryObj = { render: Shapes.Dice };

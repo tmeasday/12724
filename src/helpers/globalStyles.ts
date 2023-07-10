@@ -1,7 +1,8 @@
+import { css } from '@emotion/core';
 import { color } from '../tokens/palette';
 import { fontFamily, fontSize, fontWeight } from '../tokens/typography';
 
-export default {
+export default css({
   body: {
     fontFamily: fontFamily.primary,
     fontSize: fontSize.medium,
@@ -79,4 +80,4 @@ export default {
     borderRadius: 3,
     margin: '1rem 0',
   },
-};
+});

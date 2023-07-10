@@ -6,7 +6,7 @@ interface Props {
   style?: CSSProperties;
 }
 
-const Shape = styled.svg<Props>(({ color }) => ({
+export const Shape = styled.svg<Props>(({ color }) => ({
   height: 100,
   maxWidth: 100,
   fill: color,
