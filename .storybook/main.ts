@@ -14,8 +14,5 @@ const config: StorybookConfig = {
     options: {},
   },
 
-  docs: {
-    autodocs: true
-  }
 };
 export default config;
