@@ -18,17 +18,17 @@
     "urql": "^4.0.3"
   },
   "devDependencies": {
-    "@chromaui/addon-visual-tests": "^0.0.98",
-    "@storybook/addon-essentials": "^7.4.6",
-    "@storybook/addon-interactions": "^7.4.6",
-    "@storybook/addon-links": "^7.4.6",
-    "@storybook/blocks": "^7.4.6",
-    "@storybook/react": "^7.4.6",
-    "@storybook/react-vite": "^7.4.6",
+    "@chromaui/addon-visual-tests": "^0.0.122",
+    "@storybook/addon-essentials": "^7.6.3",
+    "@storybook/addon-interactions": "^7.6.3",
+    "@storybook/addon-links": "^7.6.3",
+    "@storybook/blocks": "^7.6.3",
+    "@storybook/react": "^7.6.3",
+    "@storybook/react-vite": "^7.6.3",
     "@storybook/testing-library": "^0.2.2",
     "@vitejs/plugin-react": "^4.0.3",
-    "chromatic": "5.6.1",
-    "storybook": "^7.4.6",
+    "chromatic": "10",
+    "storybook": "^7.6.3",
     "typescript": "5.1.6",
     "vite": "^4.4.2"
   },
@@ -40,7 +40,7 @@
     "prepare": "relative-deps",
     "chromatic": "CHROMATIC_INDEX_URL=https://index.chromatic.com chromatic --project-token gl8xnwffyjk",
     "chromatic-dev": "CHROMATIC_INDEX_URL=https://index.dev-chromatic.com chromatic",
-    "chromatic-staging": "CHROMATIC_INDEX_URL=https://index.staging-chromatic.com chromatic --project-token wu94j15cmd7",
+    "chromatic-staging": "CHROMATIC_INDEX_URL=https://index.staging-chromatic.com chromatic --project-token 34bi59t1stm",
     "storybook": "storybook dev -p 6006",
     "build-storybook": "storybook build"
   }

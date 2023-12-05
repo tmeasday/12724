@@ -6,13 +6,18 @@ const config: StorybookConfig = {
     '@storybook/addon-links',
     '@storybook/addon-essentials',
     '@storybook/addon-interactions',
-    '@chromaui/addon-visual-tests',
+    {
+      name: '@chromaui/addon-visual-tests',
+      // Use when testing VTA against staging
+      // options: {
+      //   configFile: './staging-chromatic.config.json',
+      // },
+    },
   ],
 
   framework: {
     name: '@storybook/react-vite',
     options: {},
   },
-
 };
 export default config;
