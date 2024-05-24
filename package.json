@@ -7,7 +7,7 @@
   "dependencies": {
     "@emotion/core": "10.0.22",
     "@emotion/styled": "10.0.23",
-    "@storybook/design-system": "^7.15.15",
+    "@storybook/design-system": "^7.15.17",
     "chromatic": "^6.19.8",
     "date-fns": "^2.30.0",
     "pluralize": "^8.0.0",
@@ -18,23 +18,18 @@
     "urql": "^4.0.3"
   },
   "devDependencies": {
-    "@chromaui/addon-visual-tests": "^0.0.122",
-    "@storybook/addon-essentials": "^7.6.3",
-    "@storybook/addon-interactions": "^7.6.3",
-    "@storybook/addon-links": "^7.6.3",
-    "@storybook/blocks": "^7.6.3",
-    "@storybook/react": "^7.6.3",
-    "@storybook/react-vite": "^7.6.3",
-    "@storybook/testing-library": "^0.2.2",
+    "@chromatic-com/storybook": "^1",
+    "@storybook/addon-essentials": "^8.1.2",
+    "@storybook/addon-interactions": "^8.1.2",
+    "@storybook/addon-links": "^8.1.2",
+    "@storybook/blocks": "^8.1.2",
+    "@storybook/react": "^8.1.2",
+    "@storybook/react-vite": "^8.1.2",
+    "@storybook/test": "^8.1.2",
     "@vitejs/plugin-react": "^4.0.3",
-    "chromatic": "10",
-    "storybook": "^7.6.3",
+    "storybook": "^8.1.2",
     "typescript": "5.1.6",
     "vite": "^4.4.2"
-  },
-  "relativeDependencies": {
-    "@chromaui/addon-visual-tests": "../addon-visual-tests",
-    "chromatic": "../chromatic-cli"
   },
   "scripts": {
     "prepare": "relative-deps",

@@ -7,7 +7,7 @@ const config: StorybookConfig = {
     '@storybook/addon-essentials',
     '@storybook/addon-interactions',
     {
-      name: '@chromaui/addon-visual-tests',
+      name: '@chromatic-com/storybook',
       // Use when testing VTA against staging
       // options: {
       //   configFile: './staging-chromatic.config.json',
