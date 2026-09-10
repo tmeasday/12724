@@ -3,3 +3,5 @@ node_modules
 storybook-static
 .env
 build-storybook.log
+chromatic.log
+chromatic-diagnostics.json
