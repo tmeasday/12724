@@ -2,6 +2,7 @@
 // Picks a random Shape export and sets its default color to a random hex value.
 
 import { readFileSync, writeFileSync } from 'fs';
+import { execSync } from 'child_process';
 import { fileURLToPath } from 'url';
 import { dirname, join } from 'path';
 
@@ -36,3 +37,6 @@ source = source.replace(fullMatch, fullMatch.replace(oldColor, newColor));
 
 writeFileSync(shapesPath, source);
 console.log(`Changed ${oldColor} → ${newColor} in Shapes.tsx`);
+
+execSync(`git add "${shapesPath}"`, { stdio: 'inherit' });
+execSync(`git commit -m "Random color change: ${oldColor} → ${newColor}"`, { stdio: 'inherit' });
