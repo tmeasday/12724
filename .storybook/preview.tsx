@@ -1,5 +1,5 @@
-import { Global } from '@emotion/core';
-import type { Preview } from '@storybook/react';
+import { Global } from '@emotion/react';
+import type { Preview } from '@storybook/react-vite';
 import React from 'react';
 
 import globalStyles from '../src/helpers/globalStyles';

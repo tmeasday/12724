@@ -1,4 +1,4 @@
-import { css } from '@emotion/core';
+import { css } from '@emotion/react';
 import { color } from '../tokens/palette';
 import { fontFamily, fontSize, fontWeight } from '../tokens/typography';
 
